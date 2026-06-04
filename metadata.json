@@ -1,0 +1,6 @@
+{
+  "name": "Plagiarism Checker & DSA Simulator",
+  "description": "An enterprise-grade plagiarism detection dashboard and string-matching simulator using KMP, Rabin-Karp, Winnowing, and MinHash/LSH.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
